@@ -1,0 +1,6426 @@
+Matrice des points (n x 2) :
+[[51.18216247 95.04636963]
+ [14.41596127 94.86494471]
+ [31.1831452  42.3326449 ]
+ [82.77025938 40.91991364]
+ [54.95936877  2.75591132]
+ [75.35131087 53.81433132]
+ [32.97317165 78.84287034]
+ [30.31948293 45.34978895]
+ [13.40416972 40.31129864]
+ [20.34552407 26.23133404]
+ [75.03646726 28.0408758 ]
+ [48.51909744 98.07371998]]
+
+Step 0
+Permutation:
+[ 0  1  2  3  4  5  6  7  8  9 10 11]
+Distance ancienne: 495.5195
+Distance calculee: 531.9618
+Distance choisie: 495.5195
+
+Step 1
+Permutation:
+[ 0  1  2  3  4  5  6  7  8  9 10 11]
+Distance ancienne: 495.5195
+Distance calculee: 618.7962
+Distance choisie: 495.5195
+
+Step 2
+Permutation:
+[ 0  1  2  3  4  5  6  7  8  9 10 11]
+Distance ancienne: 495.5195
+Distance calculee: 526.9779
+Distance choisie: 495.5195
+
+Step 3
+Permutation:
+[ 0  1  2  3  4  5  6  7  8  9 10 11]
+Distance ancienne: 495.5195
+Distance calculee: 618.7962
+Distance choisie: 495.5195
+
+Step 4
+Permutation:
+[ 0  1  2  3  4  5  6  7  8  9 10 11]
+Distance ancienne: 495.5195
+Distance calculee: 526.4004
+Distance choisie: 495.5195
+
+Step 5
+Permutation:
+[ 0  1  2  3  4 10  6  7  8  9  5 11]
+Distance ancienne: 495.5195
+Distance calculee: 473.2506
+Distance choisie: 473.2506
+
+Step 6
+Permutation:
+[ 0  1  2  9  4 10  6  7  8  3  5 11]
+Distance ancienne: 473.2506
+Distance calculee: 442.6674
+Distance choisie: 442.6674
+
+Step 7
+Permutation:
+[ 0  1  2  9  4 10  6  7  8  3  5 11]
+Distance ancienne: 442.6674
+Distance calculee: 491.8623
+Distance choisie: 442.6674
+
+Step 8
+Permutation:
+[ 0  1  2  9  4 10  6  7  8  3  5 11]
+Distance ancienne: 442.6674
+Distance calculee: 450.2279
+Distance choisie: 442.6674
+
+Step 9
+Permutation:
+[ 0  1  2  9  4 10  6  7  8  3  5 11]
+Distance ancienne: 442.6674
+Distance calculee: 474.1258
+Distance choisie: 442.6674
+
+Step 10
+Permutation:
+[ 0  1  2  9  4 10  6  7  8  3  5 11]
+Distance ancienne: 442.6674
+Distance calculee: 451.5737
+Distance choisie: 442.6674
+
+Step 11
+Permutation:
+[ 0  1  2  9  4 10  5  7  8  3  6 11]
+Distance ancienne: 442.6674
+Distance calculee: 435.3970
+Distance choisie: 435.3970
+
+Step 12
+Permutation:
+[ 0  1  2  3  4 10  5  7  8  9  6 11]
+Distance ancienne: 435.3970
+Distance calculee: 410.8350
+Distance choisie: 410.8350
+
+Step 13
+Permutation:
+[ 0  1  2  3  4 10  5  7  8  9  6 11]
+Distance ancienne: 410.8350
+Distance calculee: 515.1248
+Distance choisie: 410.8350
+
+Step 14
+Permutation:
+[ 0  1  2  3  4 10  5  7  8  9  6 11]
+Distance ancienne: 410.8350
+Distance calculee: 490.1529
+Distance choisie: 410.8350
+
+Step 15
+Permutation:
+[ 0  1  2  3  4 10  5  7  8  9  6 11]
+Distance ancienne: 410.8350
+Distance calculee: 552.2217
+Distance choisie: 410.8350
+
+Step 16
+Permutation:
+[ 0  1  2  3  4 10  5  7  8  9  6 11]
+Distance ancienne: 410.8350
+Distance calculee: 413.8547
+Distance choisie: 410.8350
+
+Step 18
+Permutation:
+[ 0  1  6  3  4 10  5  7  8  9  2 11]
+Distance ancienne: 410.8350
+Distance calculee: 390.1446
+Distance choisie: 390.1446
+
+Step 19
+Permutation:
+[ 0  1  6  5  4 10  3  7  8  9  2 11]
+Distance ancienne: 390.1446
+Distance calculee: 380.5907
+Distance choisie: 380.5907
+
+Step 20
+Permutation:
+[ 0  1  6  5  4 10  3  7  8  9  2 11]
+Distance ancienne: 380.5907
+Distance calculee: 573.6300
+Distance choisie: 380.5907
+
+Step 21
+Permutation:
+[ 0  1  6  5  4 10  3  7  8  9  2 11]
+Distance ancienne: 380.5907
+Distance calculee: 477.5679
+Distance choisie: 380.5907
+
+Step 23
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 380.5907
+Distance calculee: 377.5710
+Distance choisie: 377.5710
+
+Step 24
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 457.6090
+Distance choisie: 377.5710
+
+Step 25
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 558.1311
+Distance choisie: 377.5710
+
+Step 26
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 387.1248
+Distance choisie: 377.5710
+
+Step 27
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 400.0477
+Distance choisie: 377.5710
+
+Step 28
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 558.1311
+Distance choisie: 377.5710
+
+Step 29
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 400.0477
+Distance choisie: 377.5710
+
+Step 30
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 387.8193
+Distance choisie: 377.5710
+
+Step 31
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 461.8879
+Distance choisie: 377.5710
+
+Step 32
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 439.6840
+Distance choisie: 377.5710
+
+Step 33
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 510.0734
+Distance choisie: 377.5710
+
+Step 34
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 417.0211
+Distance choisie: 377.5710
+
+Step 35
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 455.0777
+Distance choisie: 377.5710
+
+Step 36
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 609.6092
+Distance choisie: 377.5710
+
+Step 37
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 473.8218
+Distance choisie: 377.5710
+
+Step 38
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 498.4301
+Distance choisie: 377.5710
+
+Step 39
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 564.5969
+Distance choisie: 377.5710
+
+Step 40
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 439.6840
+Distance choisie: 377.5710
+
+Step 41
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 393.5125
+Distance choisie: 377.5710
+
+Step 42
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 440.7443
+Distance choisie: 377.5710
+
+Step 43
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 443.2341
+Distance choisie: 377.5710
+
+Step 44
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 449.9727
+Distance choisie: 377.5710
+
+Step 46
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 473.8218
+Distance choisie: 377.5710
+
+Step 47
+Permutation:
+[ 0 11  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 455.0777
+Distance choisie: 377.5710
+
+Step 48
+Permutation:
+[11  0  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 377.5710
+Distance calculee: 374.7042
+Distance choisie: 374.7042
+
+Step 49
+Permutation:
+[11  0  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 374.7042
+Distance calculee: 469.1969
+Distance choisie: 374.7042
+
+Step 50
+Permutation:
+[11  0  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 374.7042
+Distance calculee: 557.0860
+Distance choisie: 374.7042
+
+Step 52
+Permutation:
+[11  0  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 374.7042
+Distance calculee: 407.1988
+Distance choisie: 374.7042
+
+Step 53
+Permutation:
+[11  0  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 374.7042
+Distance calculee: 469.1969
+Distance choisie: 374.7042
+
+Step 54
+Permutation:
+[11  0  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 374.7042
+Distance calculee: 476.3666
+Distance choisie: 374.7042
+
+Step 55
+Permutation:
+[11  0  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 374.7042
+Distance calculee: 612.6241
+Distance choisie: 374.7042
+
+Step 56
+Permutation:
+[11  0  6  5  4 10  3  7  8  9  2  1]
+Distance ancienne: 374.7042
+Distance calculee: 407.1988
+Distance choisie: 374.7042
+
+Step 57
+Permutation:
+[11  0  6  5  4 10  3  7  2  9  8  1]
+Distance ancienne: 374.7042
+Distance calculee: 359.6125
+Distance choisie: 359.6125
+
+Step 59
+Permutation:
+[11  0  6  5  4 10  3  7  2  9  8  1]
+Distance ancienne: 359.6125
+Distance calculee: 376.2047
+Distance choisie: 359.6125
+
+Step 60
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 359.6125
+Distance calculee: 342.9574
+Distance choisie: 342.9574
+
+Step 61
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 388.7275
+Distance choisie: 342.9574
+
+Step 62
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 434.4532
+Distance choisie: 342.9574
+
+Step 63
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 345.2148
+Distance choisie: 342.9574
+
+Step 64
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 414.1549
+Distance choisie: 342.9574
+
+Step 65
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 369.9157
+Distance choisie: 342.9574
+
+Step 66
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 498.5436
+Distance choisie: 342.9574
+
+Step 67
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 421.8127
+Distance choisie: 342.9574
+
+Step 68
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 355.7682
+Distance choisie: 342.9574
+
+Step 70
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 467.2793
+Distance choisie: 342.9574
+
+Step 71
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 580.8773
+Distance choisie: 342.9574
+
+Step 72
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 414.1549
+Distance choisie: 342.9574
+
+Step 73
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 475.4597
+Distance choisie: 342.9574
+
+Step 74
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 359.6804
+Distance choisie: 342.9574
+
+Step 75
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 466.9030
+Distance choisie: 342.9574
+
+Step 76
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 408.8754
+Distance choisie: 342.9574
+
+Step 77
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 532.2724
+Distance choisie: 342.9574
+
+Step 78
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 421.6071
+Distance choisie: 342.9574
+
+Step 79
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 495.7115
+Distance choisie: 342.9574
+
+Step 80
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 490.4314
+Distance choisie: 342.9574
+
+Step 81
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 402.4734
+Distance choisie: 342.9574
+
+Step 82
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 361.0510
+Distance choisie: 342.9574
+
+Step 83
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 377.5025
+Distance choisie: 342.9574
+
+Step 84
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 355.7682
+Distance choisie: 342.9574
+
+Step 85
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 448.0345
+Distance choisie: 342.9574
+
+Step 87
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 563.1198
+Distance choisie: 342.9574
+
+Step 88
+Permutation:
+[11  0  6  7  4 10  3  5  2  9  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 532.8150
+Distance choisie: 342.9574
+
+Step 89
+Permutation:
+[11  0  6  9  4 10  3  5  2  7  8  1]
+Distance ancienne: 342.9574
+Distance calculee: 341.7625
+Distance choisie: 341.7625
+
+Step 90
+Permutation:
+[11  0  6  9  4 10  3  5  2  7  8  1]
+Distance ancienne: 341.7625
+Distance calculee: 473.7599
+Distance choisie: 341.7625
+
+Step 91
+Permutation:
+[11  0  6  9  4 10  3  5  2  7  8  1]
+Distance ancienne: 341.7625
+Distance calculee: 373.1118
+Distance choisie: 341.7625
+
+Step 92
+Permutation:
+[11  0  6  9  4 10  3  5  2  7  8  1]
+Distance ancienne: 341.7625
+Distance calculee: 404.1720
+Distance choisie: 341.7625
+
+Step 93
+Permutation:
+[11  0  6  9  4 10  3  5  2  7  8  1]
+Distance ancienne: 341.7625
+Distance calculee: 549.9669
+Distance choisie: 341.7625
+
+Step 94
+Permutation:
+[11  0  6  9  4 10  3  5  2  7  8  1]
+Distance ancienne: 341.7625
+Distance calculee: 373.0563
+Distance choisie: 341.7625
+
+Step 95
+Permutation:
+[11  0  6  9  4 10  3  5  2  7  8  1]
+Distance ancienne: 341.7625
+Distance calculee: 367.5972
+Distance choisie: 341.7625
+
+Step 96
+Permutation:
+[11  0  6  9  4 10  3  5  2  7  8  1]
+Distance ancienne: 341.7625
+Distance calculee: 472.8679
+Distance choisie: 341.7625
+
+Step 97
+Permutation:
+[11  0  6  9  4 10  3  5  2  7  8  1]
+Distance ancienne: 341.7625
+Distance calculee: 387.8412
+Distance choisie: 341.7625
+
+Step 98
+Permutation:
+[11  0  6  9  4 10  3  5  2  7  8  1]
+Distance ancienne: 341.7625
+Distance calculee: 418.5587
+Distance choisie: 341.7625
+
+Step 99
+Permutation:
+[11  0  6  9  4 10  3  5  2  7  8  1]
+Distance ancienne: 341.7625
+Distance calculee: 473.7599
+Distance choisie: 341.7625
+
+Step 100
+Permutation:
+[11  0  6  9  4 10  3  5  2  7  8  1]
+Distance ancienne: 341.7625
+Distance calculee: 358.4855
+Distance choisie: 341.7625
+
+Step 101
+Permutation:
+[11  0  6  9  4 10  3  5  2  7  8  1]
+Distance ancienne: 341.7625
+Distance calculee: 561.9249
+Distance choisie: 341.7625
+
+Step 103
+Permutation:
+[11  0  6  9  4 10  3  5  2  7  8  1]
+Distance ancienne: 341.7625
+Distance calculee: 373.0563
+Distance choisie: 341.7625
+
+Step 104
+Permutation:
+[11  0  6  9  4 10  3  5  2  7  8  1]
+Distance ancienne: 341.7625
+Distance calculee: 504.8289
+Distance choisie: 341.7625
+
+Step 105
+Permutation:
+[11  0  6  9  4 10  3  5  2  7  8  1]
+Distance ancienne: 341.7625
+Distance calculee: 389.2910
+Distance choisie: 341.7625
+
+Step 106
+Permutation:
+[11  0  6  9  4 10  3  5  2  7  8  1]
+Distance ancienne: 341.7625
+Distance calculee: 522.7430
+Distance choisie: 341.7625
+
+Step 107
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 341.7625
+Distance calculee: 331.3887
+Distance choisie: 331.3887
+
+Step 108
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 404.9166
+Distance choisie: 331.3887
+
+Step 109
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 413.1691
+Distance choisie: 331.3887
+
+Step 110
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 455.0700
+Distance choisie: 331.3887
+
+Step 111
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 543.0125
+Distance choisie: 331.3887
+
+Step 112
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 428.6211
+Distance choisie: 331.3887
+
+Step 113
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 404.9166
+Distance choisie: 331.3887
+
+Step 114
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 357.2502
+Distance choisie: 331.3887
+
+Step 115
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 378.2950
+Distance choisie: 331.3887
+
+Step 116
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 484.8197
+Distance choisie: 331.3887
+
+Step 117
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 569.3086
+Distance choisie: 331.3887
+
+Step 118
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 354.5694
+Distance choisie: 331.3887
+
+Step 119
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 357.2234
+Distance choisie: 331.3887
+
+Step 120
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 385.2619
+Distance choisie: 331.3887
+
+Step 121
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 505.9313
+Distance choisie: 331.3887
+
+Step 123
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 393.7983
+Distance choisie: 331.3887
+
+Step 124
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 427.6395
+Distance choisie: 331.3887
+
+Step 125
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 393.7983
+Distance choisie: 331.3887
+
+Step 127
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 413.1691
+Distance choisie: 331.3887
+
+Step 128
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 394.1361
+Distance choisie: 331.3887
+
+Step 129
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 354.4781
+Distance choisie: 331.3887
+
+Step 130
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 372.2537
+Distance choisie: 331.3887
+
+Step 131
+Permutation:
+[11  0  8  9  4 10  3  5  2  7  6  1]
+Distance ancienne: 331.3887
+Distance calculee: 535.6398
+Distance choisie: 331.3887
+
+Step 132
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 331.3887
+Distance calculee: 319.3031
+Distance choisie: 319.3031
+
+Step 133
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.2423
+Distance choisie: 319.3031
+
+Step 134
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.8365
+Distance choisie: 319.3031
+
+Step 135
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.4434
+Distance choisie: 319.3031
+
+Step 136
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 398.7153
+Distance choisie: 319.3031
+
+Step 137
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 538.0546
+Distance choisie: 319.3031
+
+Step 138
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 438.7425
+Distance choisie: 319.3031
+
+Step 139
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 381.7126
+Distance choisie: 319.3031
+
+Step 140
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 527.5075
+Distance choisie: 319.3031
+
+Step 141
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 508.6180
+Distance choisie: 319.3031
+
+Step 142
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 496.5930
+Distance choisie: 319.3031
+
+Step 143
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 421.0320
+Distance choisie: 319.3031
+
+Step 144
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 461.9115
+Distance choisie: 319.3031
+
+Step 145
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.4168
+Distance choisie: 319.3031
+
+Step 146
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 523.5239
+Distance choisie: 319.3031
+
+Step 147
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.2423
+Distance choisie: 319.3031
+
+Step 148
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 460.6377
+Distance choisie: 319.3031
+
+Step 149
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 329.2314
+Distance choisie: 319.3031
+
+Step 150
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.3887
+Distance choisie: 319.3031
+
+Step 151
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 364.3998
+Distance choisie: 319.3031
+
+Step 152
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.1680
+Distance choisie: 319.3031
+
+Step 153
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 393.5792
+Distance choisie: 319.3031
+
+Step 154
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.8365
+Distance choisie: 319.3031
+
+Step 155
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 438.7425
+Distance choisie: 319.3031
+
+Step 156
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 355.8713
+Distance choisie: 319.3031
+
+Step 157
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 538.0546
+Distance choisie: 319.3031
+
+Step 158
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.6249
+Distance choisie: 319.3031
+
+Step 159
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 329.2314
+Distance choisie: 319.3031
+
+Step 160
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.3818
+Distance choisie: 319.3031
+
+Step 162
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 466.7771
+Distance choisie: 319.3031
+
+Step 163
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.4434
+Distance choisie: 319.3031
+
+Step 164
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 336.0261
+Distance choisie: 319.3031
+
+Step 165
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 464.7284
+Distance choisie: 319.3031
+
+Step 166
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 467.0353
+Distance choisie: 319.3031
+
+Step 167
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 438.7425
+Distance choisie: 319.3031
+
+Step 168
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.6249
+Distance choisie: 319.3031
+
+Step 169
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.1699
+Distance choisie: 319.3031
+
+Step 170
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.4434
+Distance choisie: 319.3031
+
+Step 171
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.3398
+Distance choisie: 319.3031
+
+Step 172
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 393.5792
+Distance choisie: 319.3031
+
+Step 173
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.3818
+Distance choisie: 319.3031
+
+Step 175
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 399.9030
+Distance choisie: 319.3031
+
+Step 177
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 472.0571
+Distance choisie: 319.3031
+
+Step 178
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 450.4085
+Distance choisie: 319.3031
+
+Step 179
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.4168
+Distance choisie: 319.3031
+
+Step 180
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 399.9030
+Distance choisie: 319.3031
+
+Step 181
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 474.8892
+Distance choisie: 319.3031
+
+Step 182
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 355.8713
+Distance choisie: 319.3031
+
+Step 183
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 474.8892
+Distance choisie: 319.3031
+
+Step 184
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 551.9663
+Distance choisie: 319.3031
+
+Step 185
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.4168
+Distance choisie: 319.3031
+
+Step 186
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 539.4654
+Distance choisie: 319.3031
+
+Step 187
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.0505
+Distance choisie: 319.3031
+
+Step 188
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 353.8482
+Distance choisie: 319.3031
+
+Step 189
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 410.7989
+Distance choisie: 319.3031
+
+Step 190
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.9854
+Distance choisie: 319.3031
+
+Step 191
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 398.7153
+Distance choisie: 319.3031
+
+Step 192
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 364.3998
+Distance choisie: 319.3031
+
+Step 193
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 424.2894
+Distance choisie: 319.3031
+
+Step 194
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 551.9663
+Distance choisie: 319.3031
+
+Step 195
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 508.6180
+Distance choisie: 319.3031
+
+Step 196
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 364.3998
+Distance choisie: 319.3031
+
+Step 197
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 539.4654
+Distance choisie: 319.3031
+
+Step 198
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.8365
+Distance choisie: 319.3031
+
+Step 199
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 395.9326
+Distance choisie: 319.3031
+
+Step 200
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 500.2836
+Distance choisie: 319.3031
+
+Step 201
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 467.0353
+Distance choisie: 319.3031
+
+Step 202
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.4434
+Distance choisie: 319.3031
+
+Step 203
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 336.0261
+Distance choisie: 319.3031
+
+Step 204
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 423.1967
+Distance choisie: 319.3031
+
+Step 205
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 355.8713
+Distance choisie: 319.3031
+
+Step 206
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 427.3533
+Distance choisie: 319.3031
+
+Step 208
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.3398
+Distance choisie: 319.3031
+
+Step 209
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.4168
+Distance choisie: 319.3031
+
+Step 210
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 527.5075
+Distance choisie: 319.3031
+
+Step 211
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 212
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 381.7126
+Distance choisie: 319.3031
+
+Step 213
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 460.6377
+Distance choisie: 319.3031
+
+Step 214
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 527.5075
+Distance choisie: 319.3031
+
+Step 215
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 393.5792
+Distance choisie: 319.3031
+
+Step 216
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 527.5075
+Distance choisie: 319.3031
+
+Step 217
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.6249
+Distance choisie: 319.3031
+
+Step 218
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 366.1381
+Distance choisie: 319.3031
+
+Step 219
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 345.1377
+Distance choisie: 319.3031
+
+Step 220
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 427.3533
+Distance choisie: 319.3031
+
+Step 221
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.1699
+Distance choisie: 319.3031
+
+Step 222
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.8365
+Distance choisie: 319.3031
+
+Step 223
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 399.9030
+Distance choisie: 319.3031
+
+Step 224
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 383.4594
+Distance choisie: 319.3031
+
+Step 226
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 523.5239
+Distance choisie: 319.3031
+
+Step 227
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 508.6180
+Distance choisie: 319.3031
+
+Step 229
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 472.0571
+Distance choisie: 319.3031
+
+Step 230
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 355.8713
+Distance choisie: 319.3031
+
+Step 231
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 336.0261
+Distance choisie: 319.3031
+
+Step 232
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 415.5538
+Distance choisie: 319.3031
+
+Step 234
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 523.5239
+Distance choisie: 319.3031
+
+Step 235
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.9854
+Distance choisie: 319.3031
+
+Step 236
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 366.1381
+Distance choisie: 319.3031
+
+Step 237
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 393.5792
+Distance choisie: 319.3031
+
+Step 238
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 538.0546
+Distance choisie: 319.3031
+
+Step 239
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.7448
+Distance choisie: 319.3031
+
+Step 241
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.3818
+Distance choisie: 319.3031
+
+Step 243
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 393.5792
+Distance choisie: 319.3031
+
+Step 244
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 530.9269
+Distance choisie: 319.3031
+
+Step 245
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.1891
+Distance choisie: 319.3031
+
+Step 246
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.4168
+Distance choisie: 319.3031
+
+Step 247
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 427.3533
+Distance choisie: 319.3031
+
+Step 248
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.4434
+Distance choisie: 319.3031
+
+Step 249
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 336.0261
+Distance choisie: 319.3031
+
+Step 250
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 466.7771
+Distance choisie: 319.3031
+
+Step 251
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 557.2229
+Distance choisie: 319.3031
+
+Step 252
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 557.2229
+Distance choisie: 319.3031
+
+Step 254
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 405.8390
+Distance choisie: 319.3031
+
+Step 255
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.0505
+Distance choisie: 319.3031
+
+Step 256
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.0732
+Distance choisie: 319.3031
+
+Step 257
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 551.9663
+Distance choisie: 319.3031
+
+Step 260
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 557.2229
+Distance choisie: 319.3031
+
+Step 262
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 421.0320
+Distance choisie: 319.3031
+
+Step 263
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 466.7771
+Distance choisie: 319.3031
+
+Step 264
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 460.6377
+Distance choisie: 319.3031
+
+Step 265
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 433.2887
+Distance choisie: 319.3031
+
+Step 266
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 421.0320
+Distance choisie: 319.3031
+
+Step 267
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 509.1402
+Distance choisie: 319.3031
+
+Step 269
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.3398
+Distance choisie: 319.3031
+
+Step 270
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.3887
+Distance choisie: 319.3031
+
+Step 271
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 467.0353
+Distance choisie: 319.3031
+
+Step 272
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 364.3998
+Distance choisie: 319.3031
+
+Step 273
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 474.8892
+Distance choisie: 319.3031
+
+Step 275
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 466.7771
+Distance choisie: 319.3031
+
+Step 276
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 277
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 466.7771
+Distance choisie: 319.3031
+
+Step 278
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.3887
+Distance choisie: 319.3031
+
+Step 280
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 539.4654
+Distance choisie: 319.3031
+
+Step 281
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.3887
+Distance choisie: 319.3031
+
+Step 282
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 398.7153
+Distance choisie: 319.3031
+
+Step 283
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 336.0261
+Distance choisie: 319.3031
+
+Step 284
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.0732
+Distance choisie: 319.3031
+
+Step 285
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 372.6834
+Distance choisie: 319.3031
+
+Step 286
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.2423
+Distance choisie: 319.3031
+
+Step 287
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 474.8892
+Distance choisie: 319.3031
+
+Step 288
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 451.3005
+Distance choisie: 319.3031
+
+Step 289
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 399.9030
+Distance choisie: 319.3031
+
+Step 290
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 329.2314
+Distance choisie: 319.3031
+
+Step 291
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 433.2887
+Distance choisie: 319.3031
+
+Step 292
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 557.2229
+Distance choisie: 319.3031
+
+Step 293
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.6249
+Distance choisie: 319.3031
+
+Step 294
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.3818
+Distance choisie: 319.3031
+
+Step 296
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 467.0353
+Distance choisie: 319.3031
+
+Step 297
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 424.2894
+Distance choisie: 319.3031
+
+Step 298
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 557.2229
+Distance choisie: 319.3031
+
+Step 299
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 427.3533
+Distance choisie: 319.3031
+
+Step 300
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 423.1967
+Distance choisie: 319.3031
+
+Step 301
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 345.1377
+Distance choisie: 319.3031
+
+Step 302
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 345.1377
+Distance choisie: 319.3031
+
+Step 303
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 449.1815
+Distance choisie: 319.3031
+
+Step 304
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 364.3998
+Distance choisie: 319.3031
+
+Step 305
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 460.6377
+Distance choisie: 319.3031
+
+Step 306
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 539.4654
+Distance choisie: 319.3031
+
+Step 307
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 415.5538
+Distance choisie: 319.3031
+
+Step 308
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 309
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 527.5075
+Distance choisie: 319.3031
+
+Step 310
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 381.7126
+Distance choisie: 319.3031
+
+Step 311
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 509.1402
+Distance choisie: 319.3031
+
+Step 312
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 336.0261
+Distance choisie: 319.3031
+
+Step 313
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.0505
+Distance choisie: 319.3031
+
+Step 314
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 381.7126
+Distance choisie: 319.3031
+
+Step 315
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 424.2894
+Distance choisie: 319.3031
+
+Step 316
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 342.4838
+Distance choisie: 319.3031
+
+Step 317
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 410.7989
+Distance choisie: 319.3031
+
+Step 318
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.0732
+Distance choisie: 319.3031
+
+Step 319
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.2486
+Distance choisie: 319.3031
+
+Step 320
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 353.8482
+Distance choisie: 319.3031
+
+Step 321
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 329.2314
+Distance choisie: 319.3031
+
+Step 322
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 438.7425
+Distance choisie: 319.3031
+
+Step 323
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.0732
+Distance choisie: 319.3031
+
+Step 324
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.0505
+Distance choisie: 319.3031
+
+Step 325
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 557.2229
+Distance choisie: 319.3031
+
+Step 326
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 466.7771
+Distance choisie: 319.3031
+
+Step 327
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.0732
+Distance choisie: 319.3031
+
+Step 328
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 551.9663
+Distance choisie: 319.3031
+
+Step 329
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.0732
+Distance choisie: 319.3031
+
+Step 330
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 415.5538
+Distance choisie: 319.3031
+
+Step 331
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 460.6377
+Distance choisie: 319.3031
+
+Step 332
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.4168
+Distance choisie: 319.3031
+
+Step 333
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 347.8168
+Distance choisie: 319.3031
+
+Step 334
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 421.0320
+Distance choisie: 319.3031
+
+Step 335
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.3398
+Distance choisie: 319.3031
+
+Step 336
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 366.1381
+Distance choisie: 319.3031
+
+Step 337
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 329.2314
+Distance choisie: 319.3031
+
+Step 338
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.4434
+Distance choisie: 319.3031
+
+Step 339
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.3398
+Distance choisie: 319.3031
+
+Step 340
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.9854
+Distance choisie: 319.3031
+
+Step 341
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 427.3533
+Distance choisie: 319.3031
+
+Step 342
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 472.0571
+Distance choisie: 319.3031
+
+Step 343
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.6249
+Distance choisie: 319.3031
+
+Step 344
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 472.0571
+Distance choisie: 319.3031
+
+Step 345
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 381.7126
+Distance choisie: 319.3031
+
+Step 346
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 415.5538
+Distance choisie: 319.3031
+
+Step 347
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 345.1377
+Distance choisie: 319.3031
+
+Step 348
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 353.8482
+Distance choisie: 319.3031
+
+Step 349
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 449.1815
+Distance choisie: 319.3031
+
+Step 350
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 423.1967
+Distance choisie: 319.3031
+
+Step 351
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 352
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 464.7284
+Distance choisie: 319.3031
+
+Step 353
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.1680
+Distance choisie: 319.3031
+
+Step 356
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 366.1381
+Distance choisie: 319.3031
+
+Step 357
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 342.4838
+Distance choisie: 319.3031
+
+Step 358
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 394.7208
+Distance choisie: 319.3031
+
+Step 359
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.2486
+Distance choisie: 319.3031
+
+Step 360
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 460.6377
+Distance choisie: 319.3031
+
+Step 361
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 527.5075
+Distance choisie: 319.3031
+
+Step 362
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.8365
+Distance choisie: 319.3031
+
+Step 363
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.4168
+Distance choisie: 319.3031
+
+Step 364
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.3887
+Distance choisie: 319.3031
+
+Step 365
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 410.7989
+Distance choisie: 319.3031
+
+Step 366
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 508.6180
+Distance choisie: 319.3031
+
+Step 367
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 364.3998
+Distance choisie: 319.3031
+
+Step 368
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 472.0571
+Distance choisie: 319.3031
+
+Step 369
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 427.3533
+Distance choisie: 319.3031
+
+Step 370
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 538.0546
+Distance choisie: 319.3031
+
+Step 371
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 394.7208
+Distance choisie: 319.3031
+
+Step 372
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.6249
+Distance choisie: 319.3031
+
+Step 373
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 467.0353
+Distance choisie: 319.3031
+
+Step 374
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 509.1402
+Distance choisie: 319.3031
+
+Step 375
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 557.2229
+Distance choisie: 319.3031
+
+Step 376
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.3887
+Distance choisie: 319.3031
+
+Step 377
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.6249
+Distance choisie: 319.3031
+
+Step 378
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 451.3005
+Distance choisie: 319.3031
+
+Step 379
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 460.6377
+Distance choisie: 319.3031
+
+Step 380
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 448.8569
+Distance choisie: 319.3031
+
+Step 381
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 523.5239
+Distance choisie: 319.3031
+
+Step 382
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 372.6834
+Distance choisie: 319.3031
+
+Step 383
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.1699
+Distance choisie: 319.3031
+
+Step 384
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 472.0571
+Distance choisie: 319.3031
+
+Step 385
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 342.4838
+Distance choisie: 319.3031
+
+Step 386
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 366.1381
+Distance choisie: 319.3031
+
+Step 387
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.1891
+Distance choisie: 319.3031
+
+Step 388
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 523.5239
+Distance choisie: 319.3031
+
+Step 389
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 427.3533
+Distance choisie: 319.3031
+
+Step 390
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 508.6180
+Distance choisie: 319.3031
+
+Step 391
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 466.7771
+Distance choisie: 319.3031
+
+Step 392
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 381.7126
+Distance choisie: 319.3031
+
+Step 393
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 424.2894
+Distance choisie: 319.3031
+
+Step 394
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 538.0546
+Distance choisie: 319.3031
+
+Step 395
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.1891
+Distance choisie: 319.3031
+
+Step 396
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.8365
+Distance choisie: 319.3031
+
+Step 397
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 364.3998
+Distance choisie: 319.3031
+
+Step 398
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.0505
+Distance choisie: 319.3031
+
+Step 399
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.1680
+Distance choisie: 319.3031
+
+Step 400
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.1699
+Distance choisie: 319.3031
+
+Step 401
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 438.7425
+Distance choisie: 319.3031
+
+Step 402
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 372.6834
+Distance choisie: 319.3031
+
+Step 403
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 523.5239
+Distance choisie: 319.3031
+
+Step 404
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 383.4594
+Distance choisie: 319.3031
+
+Step 405
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 355.8713
+Distance choisie: 319.3031
+
+Step 406
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 523.5239
+Distance choisie: 319.3031
+
+Step 407
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 509.1402
+Distance choisie: 319.3031
+
+Step 408
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 395.9326
+Distance choisie: 319.3031
+
+Step 409
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 467.0353
+Distance choisie: 319.3031
+
+Step 410
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 509.1402
+Distance choisie: 319.3031
+
+Step 411
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.6249
+Distance choisie: 319.3031
+
+Step 412
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 398.7153
+Distance choisie: 319.3031
+
+Step 413
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 551.9663
+Distance choisie: 319.3031
+
+Step 414
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 500.2836
+Distance choisie: 319.3031
+
+Step 415
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.9854
+Distance choisie: 319.3031
+
+Step 416
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 424.2894
+Distance choisie: 319.3031
+
+Step 417
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 394.7208
+Distance choisie: 319.3031
+
+Step 418
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 448.8569
+Distance choisie: 319.3031
+
+Step 419
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 451.3005
+Distance choisie: 319.3031
+
+Step 420
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 366.1381
+Distance choisie: 319.3031
+
+Step 422
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 364.3998
+Distance choisie: 319.3031
+
+Step 423
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 399.9030
+Distance choisie: 319.3031
+
+Step 425
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 345.1377
+Distance choisie: 319.3031
+
+Step 426
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 415.5538
+Distance choisie: 319.3031
+
+Step 427
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 366.1381
+Distance choisie: 319.3031
+
+Step 428
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 336.0261
+Distance choisie: 319.3031
+
+Step 429
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.8365
+Distance choisie: 319.3031
+
+Step 430
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 421.0320
+Distance choisie: 319.3031
+
+Step 431
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 539.4654
+Distance choisie: 319.3031
+
+Step 432
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 557.2229
+Distance choisie: 319.3031
+
+Step 433
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.4168
+Distance choisie: 319.3031
+
+Step 434
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 466.7771
+Distance choisie: 319.3031
+
+Step 435
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 527.5075
+Distance choisie: 319.3031
+
+Step 436
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.2423
+Distance choisie: 319.3031
+
+Step 437
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 405.8390
+Distance choisie: 319.3031
+
+Step 439
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 551.9663
+Distance choisie: 319.3031
+
+Step 440
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 508.6180
+Distance choisie: 319.3031
+
+Step 441
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 461.9115
+Distance choisie: 319.3031
+
+Step 442
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 460.6377
+Distance choisie: 319.3031
+
+Step 443
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 500.2836
+Distance choisie: 319.3031
+
+Step 444
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 366.1381
+Distance choisie: 319.3031
+
+Step 445
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 496.5930
+Distance choisie: 319.3031
+
+Step 446
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 342.4838
+Distance choisie: 319.3031
+
+Step 448
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 393.5792
+Distance choisie: 319.3031
+
+Step 449
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.9854
+Distance choisie: 319.3031
+
+Step 450
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 405.8390
+Distance choisie: 319.3031
+
+Step 451
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 329.2314
+Distance choisie: 319.3031
+
+Step 452
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 467.0353
+Distance choisie: 319.3031
+
+Step 453
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.4168
+Distance choisie: 319.3031
+
+Step 454
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.0505
+Distance choisie: 319.3031
+
+Step 455
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 381.7126
+Distance choisie: 319.3031
+
+Step 456
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 345.1377
+Distance choisie: 319.3031
+
+Step 457
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 538.0546
+Distance choisie: 319.3031
+
+Step 458
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 451.3005
+Distance choisie: 319.3031
+
+Step 459
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.8365
+Distance choisie: 319.3031
+
+Step 460
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 399.9030
+Distance choisie: 319.3031
+
+Step 461
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 395.9326
+Distance choisie: 319.3031
+
+Step 462
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 423.1967
+Distance choisie: 319.3031
+
+Step 463
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.3887
+Distance choisie: 319.3031
+
+Step 464
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.0505
+Distance choisie: 319.3031
+
+Step 465
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 438.7425
+Distance choisie: 319.3031
+
+Step 466
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 438.7425
+Distance choisie: 319.3031
+
+Step 467
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 433.2887
+Distance choisie: 319.3031
+
+Step 468
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 398.7153
+Distance choisie: 319.3031
+
+Step 469
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 398.7153
+Distance choisie: 319.3031
+
+Step 470
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.4434
+Distance choisie: 319.3031
+
+Step 471
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.0505
+Distance choisie: 319.3031
+
+Step 472
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 342.4838
+Distance choisie: 319.3031
+
+Step 473
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.3398
+Distance choisie: 319.3031
+
+Step 474
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 354.8895
+Distance choisie: 319.3031
+
+Step 475
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 393.5792
+Distance choisie: 319.3031
+
+Step 476
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 474.8892
+Distance choisie: 319.3031
+
+Step 477
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 383.4594
+Distance choisie: 319.3031
+
+Step 478
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.0505
+Distance choisie: 319.3031
+
+Step 479
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 394.7208
+Distance choisie: 319.3031
+
+Step 480
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 448.8569
+Distance choisie: 319.3031
+
+Step 481
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 539.4654
+Distance choisie: 319.3031
+
+Step 482
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 347.8168
+Distance choisie: 319.3031
+
+Step 483
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 530.9269
+Distance choisie: 319.3031
+
+Step 484
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 464.7284
+Distance choisie: 319.3031
+
+Step 485
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 372.6834
+Distance choisie: 319.3031
+
+Step 486
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 530.9269
+Distance choisie: 319.3031
+
+Step 487
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 500.2836
+Distance choisie: 319.3031
+
+Step 488
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.1891
+Distance choisie: 319.3031
+
+Step 489
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 461.9115
+Distance choisie: 319.3031
+
+Step 490
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 366.1381
+Distance choisie: 319.3031
+
+Step 491
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 448.8569
+Distance choisie: 319.3031
+
+Step 492
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 496.5930
+Distance choisie: 319.3031
+
+Step 493
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 500.2836
+Distance choisie: 319.3031
+
+Step 495
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.1699
+Distance choisie: 319.3031
+
+Step 496
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 354.8895
+Distance choisie: 319.3031
+
+Step 497
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.3887
+Distance choisie: 319.3031
+
+Step 498
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 433.2887
+Distance choisie: 319.3031
+
+Step 499
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 438.7425
+Distance choisie: 319.3031
+
+Step 500
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 474.8892
+Distance choisie: 319.3031
+
+Step 501
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.7448
+Distance choisie: 319.3031
+
+Step 502
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 405.8390
+Distance choisie: 319.3031
+
+Step 503
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.1680
+Distance choisie: 319.3031
+
+Step 504
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 421.0320
+Distance choisie: 319.3031
+
+Step 505
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 523.5239
+Distance choisie: 319.3031
+
+Step 506
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 523.5239
+Distance choisie: 319.3031
+
+Step 508
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.3818
+Distance choisie: 319.3031
+
+Step 509
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 427.3533
+Distance choisie: 319.3031
+
+Step 511
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 423.1967
+Distance choisie: 319.3031
+
+Step 512
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 355.8713
+Distance choisie: 319.3031
+
+Step 513
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 415.5538
+Distance choisie: 319.3031
+
+Step 514
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 354.8895
+Distance choisie: 319.3031
+
+Step 515
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 464.7284
+Distance choisie: 319.3031
+
+Step 516
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 517
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.4434
+Distance choisie: 319.3031
+
+Step 518
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.3818
+Distance choisie: 319.3031
+
+Step 519
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 472.0571
+Distance choisie: 319.3031
+
+Step 521
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 353.8482
+Distance choisie: 319.3031
+
+Step 522
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 405.8390
+Distance choisie: 319.3031
+
+Step 523
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 364.3998
+Distance choisie: 319.3031
+
+Step 524
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 500.2836
+Distance choisie: 319.3031
+
+Step 525
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 472.0571
+Distance choisie: 319.3031
+
+Step 526
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 427.3533
+Distance choisie: 319.3031
+
+Step 527
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 342.4838
+Distance choisie: 319.3031
+
+Step 528
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 395.9326
+Distance choisie: 319.3031
+
+Step 529
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 354.8895
+Distance choisie: 319.3031
+
+Step 530
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 530.9269
+Distance choisie: 319.3031
+
+Step 532
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 451.3005
+Distance choisie: 319.3031
+
+Step 533
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.0732
+Distance choisie: 319.3031
+
+Step 534
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.1680
+Distance choisie: 319.3031
+
+Step 535
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 438.7425
+Distance choisie: 319.3031
+
+Step 536
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 523.5239
+Distance choisie: 319.3031
+
+Step 537
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 450.4085
+Distance choisie: 319.3031
+
+Step 538
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 433.2887
+Distance choisie: 319.3031
+
+Step 539
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.3398
+Distance choisie: 319.3031
+
+Step 540
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 424.2894
+Distance choisie: 319.3031
+
+Step 542
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 451.3005
+Distance choisie: 319.3031
+
+Step 543
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 355.8713
+Distance choisie: 319.3031
+
+Step 544
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.4434
+Distance choisie: 319.3031
+
+Step 545
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 461.9115
+Distance choisie: 319.3031
+
+Step 546
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 449.1815
+Distance choisie: 319.3031
+
+Step 547
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 496.5930
+Distance choisie: 319.3031
+
+Step 548
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.6249
+Distance choisie: 319.3031
+
+Step 549
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 383.4594
+Distance choisie: 319.3031
+
+Step 550
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 551
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 460.6377
+Distance choisie: 319.3031
+
+Step 552
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 496.5930
+Distance choisie: 319.3031
+
+Step 553
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 449.1815
+Distance choisie: 319.3031
+
+Step 555
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 398.7153
+Distance choisie: 319.3031
+
+Step 557
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.9854
+Distance choisie: 319.3031
+
+Step 558
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 395.9326
+Distance choisie: 319.3031
+
+Step 559
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 530.9269
+Distance choisie: 319.3031
+
+Step 560
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 530.9269
+Distance choisie: 319.3031
+
+Step 561
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 527.5075
+Distance choisie: 319.3031
+
+Step 562
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.0732
+Distance choisie: 319.3031
+
+Step 563
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 329.2314
+Distance choisie: 319.3031
+
+Step 564
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 399.9030
+Distance choisie: 319.3031
+
+Step 565
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 467.0353
+Distance choisie: 319.3031
+
+Step 568
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 345.1377
+Distance choisie: 319.3031
+
+Step 569
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 405.8390
+Distance choisie: 319.3031
+
+Step 570
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 557.2229
+Distance choisie: 319.3031
+
+Step 571
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 393.5792
+Distance choisie: 319.3031
+
+Step 573
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 509.1402
+Distance choisie: 319.3031
+
+Step 574
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 538.0546
+Distance choisie: 319.3031
+
+Step 575
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 410.7989
+Distance choisie: 319.3031
+
+Step 576
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.4434
+Distance choisie: 319.3031
+
+Step 577
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 508.6180
+Distance choisie: 319.3031
+
+Step 578
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 460.6377
+Distance choisie: 319.3031
+
+Step 580
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 336.0261
+Distance choisie: 319.3031
+
+Step 581
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 381.7126
+Distance choisie: 319.3031
+
+Step 582
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 353.8482
+Distance choisie: 319.3031
+
+Step 584
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 466.7771
+Distance choisie: 319.3031
+
+Step 585
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 523.5239
+Distance choisie: 319.3031
+
+Step 586
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 398.7153
+Distance choisie: 319.3031
+
+Step 587
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 372.6834
+Distance choisie: 319.3031
+
+Step 588
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 353.8482
+Distance choisie: 319.3031
+
+Step 589
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.0505
+Distance choisie: 319.3031
+
+Step 590
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 538.0546
+Distance choisie: 319.3031
+
+Step 591
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 467.0353
+Distance choisie: 319.3031
+
+Step 592
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 474.8892
+Distance choisie: 319.3031
+
+Step 594
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 424.2894
+Distance choisie: 319.3031
+
+Step 595
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 366.1381
+Distance choisie: 319.3031
+
+Step 596
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 451.3005
+Distance choisie: 319.3031
+
+Step 597
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 353.8482
+Distance choisie: 319.3031
+
+Step 598
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 467.0353
+Distance choisie: 319.3031
+
+Step 599
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.0505
+Distance choisie: 319.3031
+
+Step 600
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 395.9326
+Distance choisie: 319.3031
+
+Step 601
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.1699
+Distance choisie: 319.3031
+
+Step 602
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.4434
+Distance choisie: 319.3031
+
+Step 603
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 539.4654
+Distance choisie: 319.3031
+
+Step 604
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.6249
+Distance choisie: 319.3031
+
+Step 605
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 405.8390
+Distance choisie: 319.3031
+
+Step 606
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 467.0353
+Distance choisie: 319.3031
+
+Step 607
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.2486
+Distance choisie: 319.3031
+
+Step 608
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 336.0261
+Distance choisie: 319.3031
+
+Step 609
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.3398
+Distance choisie: 319.3031
+
+Step 610
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 464.7284
+Distance choisie: 319.3031
+
+Step 611
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 461.9115
+Distance choisie: 319.3031
+
+Step 612
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 461.9115
+Distance choisie: 319.3031
+
+Step 613
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.3887
+Distance choisie: 319.3031
+
+Step 614
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 538.0546
+Distance choisie: 319.3031
+
+Step 615
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 427.3533
+Distance choisie: 319.3031
+
+Step 617
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.2486
+Distance choisie: 319.3031
+
+Step 619
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 336.0261
+Distance choisie: 319.3031
+
+Step 620
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 448.8569
+Distance choisie: 319.3031
+
+Step 621
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 364.3998
+Distance choisie: 319.3031
+
+Step 623
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.6249
+Distance choisie: 319.3031
+
+Step 624
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.9854
+Distance choisie: 319.3031
+
+Step 625
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 329.2314
+Distance choisie: 319.3031
+
+Step 626
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 496.5930
+Distance choisie: 319.3031
+
+Step 627
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 464.7284
+Distance choisie: 319.3031
+
+Step 628
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.1891
+Distance choisie: 319.3031
+
+Step 629
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 630
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.2486
+Distance choisie: 319.3031
+
+Step 631
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 393.5792
+Distance choisie: 319.3031
+
+Step 632
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 464.7284
+Distance choisie: 319.3031
+
+Step 633
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 539.4654
+Distance choisie: 319.3031
+
+Step 634
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 527.5075
+Distance choisie: 319.3031
+
+Step 636
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 355.8713
+Distance choisie: 319.3031
+
+Step 638
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 383.4594
+Distance choisie: 319.3031
+
+Step 639
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 500.2836
+Distance choisie: 319.3031
+
+Step 640
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 433.2887
+Distance choisie: 319.3031
+
+Step 641
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 539.4654
+Distance choisie: 319.3031
+
+Step 642
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 472.0571
+Distance choisie: 319.3031
+
+Step 643
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 423.1967
+Distance choisie: 319.3031
+
+Step 644
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 496.5930
+Distance choisie: 319.3031
+
+Step 645
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.3818
+Distance choisie: 319.3031
+
+Step 646
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.8365
+Distance choisie: 319.3031
+
+Step 647
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 399.9030
+Distance choisie: 319.3031
+
+Step 648
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 424.2894
+Distance choisie: 319.3031
+
+Step 650
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.1699
+Distance choisie: 319.3031
+
+Step 651
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 467.0353
+Distance choisie: 319.3031
+
+Step 654
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 415.5538
+Distance choisie: 319.3031
+
+Step 655
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.9854
+Distance choisie: 319.3031
+
+Step 656
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.2486
+Distance choisie: 319.3031
+
+Step 657
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 658
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 354.8895
+Distance choisie: 319.3031
+
+Step 659
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 496.5930
+Distance choisie: 319.3031
+
+Step 660
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 372.6834
+Distance choisie: 319.3031
+
+Step 661
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.2423
+Distance choisie: 319.3031
+
+Step 662
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 663
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.0732
+Distance choisie: 319.3031
+
+Step 664
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 460.6377
+Distance choisie: 319.3031
+
+Step 665
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.2423
+Distance choisie: 319.3031
+
+Step 666
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 353.8482
+Distance choisie: 319.3031
+
+Step 667
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.4168
+Distance choisie: 319.3031
+
+Step 668
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.1699
+Distance choisie: 319.3031
+
+Step 669
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 381.7126
+Distance choisie: 319.3031
+
+Step 670
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.0505
+Distance choisie: 319.3031
+
+Step 672
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 467.0353
+Distance choisie: 319.3031
+
+Step 673
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 415.5538
+Distance choisie: 319.3031
+
+Step 674
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.3398
+Distance choisie: 319.3031
+
+Step 675
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 345.1377
+Distance choisie: 319.3031
+
+Step 676
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 427.3533
+Distance choisie: 319.3031
+
+Step 677
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 342.4838
+Distance choisie: 319.3031
+
+Step 678
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 394.7208
+Distance choisie: 319.3031
+
+Step 679
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 448.8569
+Distance choisie: 319.3031
+
+Step 680
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.2423
+Distance choisie: 319.3031
+
+Step 681
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 438.7425
+Distance choisie: 319.3031
+
+Step 682
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 474.8892
+Distance choisie: 319.3031
+
+Step 683
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 438.7425
+Distance choisie: 319.3031
+
+Step 684
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 449.1815
+Distance choisie: 319.3031
+
+Step 685
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.0505
+Distance choisie: 319.3031
+
+Step 686
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 466.7771
+Distance choisie: 319.3031
+
+Step 688
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.3398
+Distance choisie: 319.3031
+
+Step 689
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.1680
+Distance choisie: 319.3031
+
+Step 690
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 410.7989
+Distance choisie: 319.3031
+
+Step 691
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.2423
+Distance choisie: 319.3031
+
+Step 692
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 398.7153
+Distance choisie: 319.3031
+
+Step 693
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 694
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 508.6180
+Distance choisie: 319.3031
+
+Step 695
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 696
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 342.4838
+Distance choisie: 319.3031
+
+Step 697
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 347.8168
+Distance choisie: 319.3031
+
+Step 698
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 538.0546
+Distance choisie: 319.3031
+
+Step 699
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.6249
+Distance choisie: 319.3031
+
+Step 700
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 701
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 500.2836
+Distance choisie: 319.3031
+
+Step 702
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 523.5239
+Distance choisie: 319.3031
+
+Step 703
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.4434
+Distance choisie: 319.3031
+
+Step 704
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.1699
+Distance choisie: 319.3031
+
+Step 705
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.1699
+Distance choisie: 319.3031
+
+Step 706
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.0732
+Distance choisie: 319.3031
+
+Step 707
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 353.8482
+Distance choisie: 319.3031
+
+Step 708
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 538.0546
+Distance choisie: 319.3031
+
+Step 709
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.1680
+Distance choisie: 319.3031
+
+Step 710
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.2423
+Distance choisie: 319.3031
+
+Step 711
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 464.7284
+Distance choisie: 319.3031
+
+Step 712
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 383.4594
+Distance choisie: 319.3031
+
+Step 713
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 381.7126
+Distance choisie: 319.3031
+
+Step 714
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 423.1967
+Distance choisie: 319.3031
+
+Step 715
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 551.9663
+Distance choisie: 319.3031
+
+Step 716
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 496.5930
+Distance choisie: 319.3031
+
+Step 717
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.2486
+Distance choisie: 319.3031
+
+Step 718
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 719
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 474.8892
+Distance choisie: 319.3031
+
+Step 720
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 474.8892
+Distance choisie: 319.3031
+
+Step 721
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.4434
+Distance choisie: 319.3031
+
+Step 722
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.2423
+Distance choisie: 319.3031
+
+Step 723
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.0505
+Distance choisie: 319.3031
+
+Step 724
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 399.9030
+Distance choisie: 319.3031
+
+Step 725
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 372.6834
+Distance choisie: 319.3031
+
+Step 726
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 451.3005
+Distance choisie: 319.3031
+
+Step 727
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 467.0353
+Distance choisie: 319.3031
+
+Step 728
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 424.2894
+Distance choisie: 319.3031
+
+Step 729
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 399.9030
+Distance choisie: 319.3031
+
+Step 730
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 405.8390
+Distance choisie: 319.3031
+
+Step 731
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 372.6834
+Distance choisie: 319.3031
+
+Step 732
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.4434
+Distance choisie: 319.3031
+
+Step 733
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.0505
+Distance choisie: 319.3031
+
+Step 734
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 381.7126
+Distance choisie: 319.3031
+
+Step 735
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 405.8390
+Distance choisie: 319.3031
+
+Step 736
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 449.1815
+Distance choisie: 319.3031
+
+Step 737
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 467.0353
+Distance choisie: 319.3031
+
+Step 738
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 509.1402
+Distance choisie: 319.3031
+
+Step 740
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 500.2836
+Distance choisie: 319.3031
+
+Step 741
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 466.7771
+Distance choisie: 319.3031
+
+Step 742
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 398.7153
+Distance choisie: 319.3031
+
+Step 743
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.2423
+Distance choisie: 319.3031
+
+Step 744
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 467.0353
+Distance choisie: 319.3031
+
+Step 745
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 393.5792
+Distance choisie: 319.3031
+
+Step 747
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 410.7989
+Distance choisie: 319.3031
+
+Step 748
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 474.8892
+Distance choisie: 319.3031
+
+Step 749
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.6249
+Distance choisie: 319.3031
+
+Step 750
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 383.4594
+Distance choisie: 319.3031
+
+Step 751
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 393.5792
+Distance choisie: 319.3031
+
+Step 753
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 410.7989
+Distance choisie: 319.3031
+
+Step 754
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 523.5239
+Distance choisie: 319.3031
+
+Step 755
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 530.9269
+Distance choisie: 319.3031
+
+Step 756
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.4168
+Distance choisie: 319.3031
+
+Step 758
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.8365
+Distance choisie: 319.3031
+
+Step 759
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 398.7153
+Distance choisie: 319.3031
+
+Step 760
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.3398
+Distance choisie: 319.3031
+
+Step 761
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 395.9326
+Distance choisie: 319.3031
+
+Step 762
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 472.0571
+Distance choisie: 319.3031
+
+Step 763
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 538.0546
+Distance choisie: 319.3031
+
+Step 764
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 527.5075
+Distance choisie: 319.3031
+
+Step 765
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 405.8390
+Distance choisie: 319.3031
+
+Step 766
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 450.4085
+Distance choisie: 319.3031
+
+Step 767
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 353.8482
+Distance choisie: 319.3031
+
+Step 768
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.3887
+Distance choisie: 319.3031
+
+Step 769
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.1699
+Distance choisie: 319.3031
+
+Step 770
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 523.5239
+Distance choisie: 319.3031
+
+Step 771
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 329.2314
+Distance choisie: 319.3031
+
+Step 772
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 354.8895
+Distance choisie: 319.3031
+
+Step 773
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.0732
+Distance choisie: 319.3031
+
+Step 774
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 527.5075
+Distance choisie: 319.3031
+
+Step 777
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.3398
+Distance choisie: 319.3031
+
+Step 778
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 448.8569
+Distance choisie: 319.3031
+
+Step 779
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 780
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.1891
+Distance choisie: 319.3031
+
+Step 781
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 395.9326
+Distance choisie: 319.3031
+
+Step 782
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 353.8482
+Distance choisie: 319.3031
+
+Step 783
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 538.0546
+Distance choisie: 319.3031
+
+Step 784
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.4434
+Distance choisie: 319.3031
+
+Step 785
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 508.6180
+Distance choisie: 319.3031
+
+Step 786
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.4168
+Distance choisie: 319.3031
+
+Step 787
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 788
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 364.3998
+Distance choisie: 319.3031
+
+Step 789
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 472.0571
+Distance choisie: 319.3031
+
+Step 790
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 557.2229
+Distance choisie: 319.3031
+
+Step 791
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 366.1381
+Distance choisie: 319.3031
+
+Step 792
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.8365
+Distance choisie: 319.3031
+
+Step 795
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.1680
+Distance choisie: 319.3031
+
+Step 796
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.2486
+Distance choisie: 319.3031
+
+Step 797
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 353.8482
+Distance choisie: 319.3031
+
+Step 798
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 424.2894
+Distance choisie: 319.3031
+
+Step 800
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 527.5075
+Distance choisie: 319.3031
+
+Step 801
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 394.7208
+Distance choisie: 319.3031
+
+Step 802
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 372.6834
+Distance choisie: 319.3031
+
+Step 803
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 448.8569
+Distance choisie: 319.3031
+
+Step 805
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 530.9269
+Distance choisie: 319.3031
+
+Step 806
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.3887
+Distance choisie: 319.3031
+
+Step 807
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.1699
+Distance choisie: 319.3031
+
+Step 808
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 557.2229
+Distance choisie: 319.3031
+
+Step 809
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 551.9663
+Distance choisie: 319.3031
+
+Step 810
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 811
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 398.7153
+Distance choisie: 319.3031
+
+Step 812
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 509.1402
+Distance choisie: 319.3031
+
+Step 813
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.7448
+Distance choisie: 319.3031
+
+Step 814
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 415.5538
+Distance choisie: 319.3031
+
+Step 815
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.1891
+Distance choisie: 319.3031
+
+Step 816
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 500.2836
+Distance choisie: 319.3031
+
+Step 817
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 398.7153
+Distance choisie: 319.3031
+
+Step 818
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 366.1381
+Distance choisie: 319.3031
+
+Step 820
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 508.6180
+Distance choisie: 319.3031
+
+Step 821
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.8365
+Distance choisie: 319.3031
+
+Step 822
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 393.5792
+Distance choisie: 319.3031
+
+Step 823
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 405.8390
+Distance choisie: 319.3031
+
+Step 824
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 354.8895
+Distance choisie: 319.3031
+
+Step 825
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 405.8390
+Distance choisie: 319.3031
+
+Step 826
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 399.9030
+Distance choisie: 319.3031
+
+Step 828
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.2486
+Distance choisie: 319.3031
+
+Step 829
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 500.2836
+Distance choisie: 319.3031
+
+Step 831
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 372.6834
+Distance choisie: 319.3031
+
+Step 832
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 394.7208
+Distance choisie: 319.3031
+
+Step 833
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.7448
+Distance choisie: 319.3031
+
+Step 835
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 836
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 381.7126
+Distance choisie: 319.3031
+
+Step 837
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 527.5075
+Distance choisie: 319.3031
+
+Step 838
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.6249
+Distance choisie: 319.3031
+
+Step 839
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 523.5239
+Distance choisie: 319.3031
+
+Step 840
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 527.5075
+Distance choisie: 319.3031
+
+Step 841
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.0732
+Distance choisie: 319.3031
+
+Step 842
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 500.2836
+Distance choisie: 319.3031
+
+Step 843
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 421.0320
+Distance choisie: 319.3031
+
+Step 844
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 347.8168
+Distance choisie: 319.3031
+
+Step 845
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 354.8895
+Distance choisie: 319.3031
+
+Step 846
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 847
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 353.8482
+Distance choisie: 319.3031
+
+Step 848
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 551.9663
+Distance choisie: 319.3031
+
+Step 849
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 383.4594
+Distance choisie: 319.3031
+
+Step 850
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 393.5792
+Distance choisie: 319.3031
+
+Step 851
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 427.3533
+Distance choisie: 319.3031
+
+Step 852
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 353.8482
+Distance choisie: 319.3031
+
+Step 853
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 450.4085
+Distance choisie: 319.3031
+
+Step 855
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 347.8168
+Distance choisie: 319.3031
+
+Step 856
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 538.0546
+Distance choisie: 319.3031
+
+Step 857
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.7448
+Distance choisie: 319.3031
+
+Step 858
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 342.4838
+Distance choisie: 319.3031
+
+Step 859
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.7448
+Distance choisie: 319.3031
+
+Step 860
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 353.8482
+Distance choisie: 319.3031
+
+Step 863
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 467.0353
+Distance choisie: 319.3031
+
+Step 864
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 345.1377
+Distance choisie: 319.3031
+
+Step 865
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 366.1381
+Distance choisie: 319.3031
+
+Step 866
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 467.0353
+Distance choisie: 319.3031
+
+Step 867
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 424.2894
+Distance choisie: 319.3031
+
+Step 868
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.7448
+Distance choisie: 319.3031
+
+Step 869
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.4168
+Distance choisie: 319.3031
+
+Step 870
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.1699
+Distance choisie: 319.3031
+
+Step 871
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.2423
+Distance choisie: 319.3031
+
+Step 872
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 496.5930
+Distance choisie: 319.3031
+
+Step 875
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 876
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 523.5239
+Distance choisie: 319.3031
+
+Step 877
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 539.4654
+Distance choisie: 319.3031
+
+Step 878
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 398.7153
+Distance choisie: 319.3031
+
+Step 879
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 394.7208
+Distance choisie: 319.3031
+
+Step 881
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 427.3533
+Distance choisie: 319.3031
+
+Step 882
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 460.6377
+Distance choisie: 319.3031
+
+Step 883
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 336.0261
+Distance choisie: 319.3031
+
+Step 884
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 329.2314
+Distance choisie: 319.3031
+
+Step 885
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 427.3533
+Distance choisie: 319.3031
+
+Step 886
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 438.7425
+Distance choisie: 319.3031
+
+Step 887
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.2423
+Distance choisie: 319.3031
+
+Step 888
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.2423
+Distance choisie: 319.3031
+
+Step 889
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 890
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 523.5239
+Distance choisie: 319.3031
+
+Step 891
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.3398
+Distance choisie: 319.3031
+
+Step 892
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 424.2894
+Distance choisie: 319.3031
+
+Step 893
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 450.4085
+Distance choisie: 319.3031
+
+Step 894
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 509.1402
+Distance choisie: 319.3031
+
+Step 895
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 438.7425
+Distance choisie: 319.3031
+
+Step 896
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.4168
+Distance choisie: 319.3031
+
+Step 899
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 383.4594
+Distance choisie: 319.3031
+
+Step 900
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.1699
+Distance choisie: 319.3031
+
+Step 901
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 410.7989
+Distance choisie: 319.3031
+
+Step 902
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.9854
+Distance choisie: 319.3031
+
+Step 903
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 450.4085
+Distance choisie: 319.3031
+
+Step 904
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 405.8390
+Distance choisie: 319.3031
+
+Step 906
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 450.4085
+Distance choisie: 319.3031
+
+Step 907
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 460.6377
+Distance choisie: 319.3031
+
+Step 908
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 450.4085
+Distance choisie: 319.3031
+
+Step 909
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 424.2894
+Distance choisie: 319.3031
+
+Step 910
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.8365
+Distance choisie: 319.3031
+
+Step 911
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 347.8168
+Distance choisie: 319.3031
+
+Step 912
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.3398
+Distance choisie: 319.3031
+
+Step 913
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.7448
+Distance choisie: 319.3031
+
+Step 914
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 538.0546
+Distance choisie: 319.3031
+
+Step 915
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 539.4654
+Distance choisie: 319.3031
+
+Step 916
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 415.5538
+Distance choisie: 319.3031
+
+Step 917
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 464.7284
+Distance choisie: 319.3031
+
+Step 918
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 372.6834
+Distance choisie: 319.3031
+
+Step 919
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.7448
+Distance choisie: 319.3031
+
+Step 920
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 395.9326
+Distance choisie: 319.3031
+
+Step 921
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.2423
+Distance choisie: 319.3031
+
+Step 922
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.1891
+Distance choisie: 319.3031
+
+Step 923
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 496.5930
+Distance choisie: 319.3031
+
+Step 924
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 538.0546
+Distance choisie: 319.3031
+
+Step 925
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 405.8390
+Distance choisie: 319.3031
+
+Step 926
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 364.3998
+Distance choisie: 319.3031
+
+Step 927
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 438.7425
+Distance choisie: 319.3031
+
+Step 928
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.1891
+Distance choisie: 319.3031
+
+Step 929
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 509.1402
+Distance choisie: 319.3031
+
+Step 930
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 509.1402
+Distance choisie: 319.3031
+
+Step 931
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 360.2997
+Distance choisie: 319.3031
+
+Step 932
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.6249
+Distance choisie: 319.3031
+
+Step 933
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 424.2894
+Distance choisie: 319.3031
+
+Step 934
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 366.1381
+Distance choisie: 319.3031
+
+Step 935
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 423.1967
+Distance choisie: 319.3031
+
+Step 936
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 372.6834
+Distance choisie: 319.3031
+
+Step 937
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 538.0546
+Distance choisie: 319.3031
+
+Step 938
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.3398
+Distance choisie: 319.3031
+
+Step 939
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.0732
+Distance choisie: 319.3031
+
+Step 940
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 472.0571
+Distance choisie: 319.3031
+
+Step 941
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 448.8569
+Distance choisie: 319.3031
+
+Step 942
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 539.4654
+Distance choisie: 319.3031
+
+Step 943
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 336.0261
+Distance choisie: 319.3031
+
+Step 944
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 467.0353
+Distance choisie: 319.3031
+
+Step 945
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 423.1967
+Distance choisie: 319.3031
+
+Step 946
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 438.7425
+Distance choisie: 319.3031
+
+Step 948
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 366.1381
+Distance choisie: 319.3031
+
+Step 949
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 399.9030
+Distance choisie: 319.3031
+
+Step 951
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 372.6834
+Distance choisie: 319.3031
+
+Step 952
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 433.2887
+Distance choisie: 319.3031
+
+Step 953
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 523.5239
+Distance choisie: 319.3031
+
+Step 954
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 496.5930
+Distance choisie: 319.3031
+
+Step 955
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 336.0261
+Distance choisie: 319.3031
+
+Step 956
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 461.9115
+Distance choisie: 319.3031
+
+Step 957
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 336.0261
+Distance choisie: 319.3031
+
+Step 958
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.6249
+Distance choisie: 319.3031
+
+Step 959
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 347.8168
+Distance choisie: 319.3031
+
+Step 960
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.3398
+Distance choisie: 319.3031
+
+Step 961
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 467.0353
+Distance choisie: 319.3031
+
+Step 962
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 346.8365
+Distance choisie: 319.3031
+
+Step 963
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 551.9663
+Distance choisie: 319.3031
+
+Step 964
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 438.7425
+Distance choisie: 319.3031
+
+Step 965
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 395.9326
+Distance choisie: 319.3031
+
+Step 966
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 342.4838
+Distance choisie: 319.3031
+
+Step 967
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.1699
+Distance choisie: 319.3031
+
+Step 968
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 421.0320
+Distance choisie: 319.3031
+
+Step 969
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 395.9326
+Distance choisie: 319.3031
+
+Step 970
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 450.4085
+Distance choisie: 319.3031
+
+Step 971
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 354.8895
+Distance choisie: 319.3031
+
+Step 972
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 345.1377
+Distance choisie: 319.3031
+
+Step 973
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 551.9663
+Distance choisie: 319.3031
+
+Step 974
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 398.7153
+Distance choisie: 319.3031
+
+Step 975
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 530.9269
+Distance choisie: 319.3031
+
+Step 976
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 443.2486
+Distance choisie: 319.3031
+
+Step 977
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 438.7425
+Distance choisie: 319.3031
+
+Step 978
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 398.7153
+Distance choisie: 319.3031
+
+Step 979
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 474.8892
+Distance choisie: 319.3031
+
+Step 980
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 557.2229
+Distance choisie: 319.3031
+
+Step 981
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 364.3998
+Distance choisie: 319.3031
+
+Step 982
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 461.9115
+Distance choisie: 319.3031
+
+Step 983
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 421.0320
+Distance choisie: 319.3031
+
+Step 984
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 347.8168
+Distance choisie: 319.3031
+
+Step 985
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 365.3818
+Distance choisie: 319.3031
+
+Step 986
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 403.1891
+Distance choisie: 319.3031
+
+Step 987
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 464.7284
+Distance choisie: 319.3031
+
+Step 989
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 382.0505
+Distance choisie: 319.3031
+
+Step 990
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 472.0571
+Distance choisie: 319.3031
+
+Step 991
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 336.0261
+Distance choisie: 319.3031
+
+Step 992
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 448.8569
+Distance choisie: 319.3031
+
+Step 993
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 472.0571
+Distance choisie: 319.3031
+
+Step 994
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 508.6180
+Distance choisie: 319.3031
+
+Step 995
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 345.1377
+Distance choisie: 319.3031
+
+Step 996
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 322.1699
+Distance choisie: 319.3031
+
+Step 998
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 331.7448
+Distance choisie: 319.3031
+
+Step 999
+Permutation:
+[11  1  8  9  4 10  3  5  2  7  6  0]
+Distance ancienne: 319.3031
+Distance calculee: 424.2894
+Distance choisie: 319.3031
+
